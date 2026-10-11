@@ -1,0 +1,11 @@
+The **Review** tab is always on the ribbon. It has the tools that check your words and your design before you share or print.
+
+- **Proofing** has **Spelling**, **Research**, and **Thesaurus**. See [Spelling, thesaurus, research, and hyphenation](Spelling,-thesaurus,-research,-and-hyphenation).
+- **Language** has **Translate**, which opens your selected text in a free translation site, and **Set Proofing Language…**, which tells spelling and hyphenation which language the text is in. See [Spelling, thesaurus, research, and hyphenation](Spelling,-thesaurus,-research,-and-hyphenation).
+- **Check** has **Run Design Checker**, which lists problems such as empty pages. It also has **Word Count**, which shows how many pages, words, characters, paragraphs, text boxes, and pictures you have, and **Hyphenation…**, which sets how words break at line ends. See [Check your design](Check-your-design).
+
+## Related
+
+- [Spelling, thesaurus, research, and hyphenation](Spelling,-thesaurus,-research,-and-hyphenation)
+- [Check your design](Check-your-design)
+- [Find and replace text](Find-and-replace-text)

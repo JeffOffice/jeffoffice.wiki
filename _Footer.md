@@ -1,0 +1,1 @@
+These pages are generated from JeffPub's built-in Help (`resources/help/en` in the [repository](https://github.com/JeffOffice/jeffpub/tree/main/resources/help/en)) and are replaced on each update, so edits belong in the repository.

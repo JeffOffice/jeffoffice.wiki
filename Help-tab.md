@@ -1,0 +1,16 @@
+The **Help** tab is always on the ribbon, after the **View** tab. Use it to get help, report a problem, or suggest an idea.
+
+- **Help** group: four buttons. See [Welcome to JeffPub](Welcome-to-JeffPub) and [Get help and report problems](Get-help-and-report-problems).
+
+| Button | What it does | KeyTip |
+|---|---|---|
+| **Help** | Opens the Help pane on the right. You can also press F1 or click the **?** button at the right end of the tab row. | Alt, Y, H |
+| **Feedback** | Opens a GitHub page where you report a problem or suggest an idea. You need a free GitHub account. | Alt, Y, K |
+| **Keyboard Shortcuts** | Opens the help topic about using JeffPub with the keyboard, with a list of every command's keys. | Alt, Y, S |
+| **What's New** | Opens the notes for your version of JeffPub on GitHub, in your web browser. | Alt, Y, W |
+
+## Related
+
+- [Welcome to JeffPub](Welcome-to-JeffPub)
+- [Get help and report problems](Get-help-and-report-problems)
+- [Use JeffPub with the keyboard](Use-JeffPub-with-the-keyboard)

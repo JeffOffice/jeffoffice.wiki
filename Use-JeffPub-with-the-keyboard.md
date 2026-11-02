@@ -92,7 +92,7 @@ While you type in a table, **Tab** moves to the next cell. Tab in the last cell 
 | Redo | Ctrl+Y | Quick Toolbar |
 | Print | Ctrl+P | Quick Toolbar |
 | Change Case | Shift+F3 |  |
-| Close | Ctrl+F4 |  |
+| Close | Ctrl+F4, Ctrl+W |  |
 | Collapse the Ribbon | Ctrl+F1 |  |
 | Copy Formatting | Ctrl+Shift+C |  |
 | Duplicate | Ctrl+D |  |

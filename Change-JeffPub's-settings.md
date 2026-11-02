@@ -22,7 +22,7 @@ These check boxes control spelling and typing help. See [Check spelling and hyph
 
 ## Save
 
-- **Save AutoRecover information every** sets how often JeffPub makes spare copies of unsaved work, from 1 to 120 minutes. See [Get back unsaved work](Get-back-unsaved-work).
+- **Save automatic recovery information every** sets how often JeffPub makes spare copies of unsaved work, from 1 to 120 minutes. See [Get back unsaved work](Get-back-unsaved-work).
 - **Always create backup copy** keeps the older file as "Backup of" plus its name each time you save.
 
 ## Advanced

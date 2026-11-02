@@ -10,7 +10,7 @@ Press **F1** for Help about what you are doing. Press **Ctrl+F1** to collapse or
 
 KeyTips are small letters that show up on the ribbon. They let you reach any button without the mouse.
 
-1. Press and release **Alt**. Letters appear on the **File** button, on each tab, and on the Quick Access Toolbar. The Quick Access Toolbar buttons use the numbers 1 to 4.
+1. Press and release **Alt**. Letters appear on the **File** button, on each tab, and on the quick toolbar. The quick toolbar buttons use the numbers 1 to 4.
 2. Press the letter of the tab you want, such as **H** for **Home**. The letters for that tab's buttons appear.
 3. Type the letters of the button you want. For example, **T** then **B** is **Draw Text Box**.
 
@@ -87,10 +87,10 @@ While you type in a table, **Tab** moves to the next cell. Tab in the last cell 
 | Help | F1 | Help > Help |
 | Insert Date | Alt+Shift+D | Master Page > Header & Footer |
 | Insert Time | Alt+Shift+T | Master Page > Header & Footer |
-| Save | Ctrl+S | Quick Access Toolbar |
-| Undo | Ctrl+Z | Quick Access Toolbar |
-| Redo | Ctrl+Y | Quick Access Toolbar |
-| Print | Ctrl+P | Quick Access Toolbar |
+| Save | Ctrl+S | Quick Toolbar |
+| Undo | Ctrl+Z | Quick Toolbar |
+| Redo | Ctrl+Y | Quick Toolbar |
+| Print | Ctrl+P | Quick Toolbar |
 | Change Case | Shift+F3 |  |
 | Close | Ctrl+F4 |  |
 | Collapse the Ribbon | Ctrl+F1 |  |

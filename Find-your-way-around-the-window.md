@@ -8,11 +8,11 @@ More tabs appear when you select something. Select a picture, and **Picture Form
 
 To make more room for the page, collapse the ribbon. Click the arrow at the far right of the tab row, double-click a tab, or press Ctrl+F1. Only the tab names stay. Click a tab to show the buttons again. The **?** button next to the arrow opens Help.
 
-## The File button and the Quick Access Toolbar
+## The File button and the Quick Toolbar
 
 The **File** button is left of the tabs. It opens the File page, where you start, open, save, print, and share. Press Esc or click **Back to publication** to return. See [File tab](File-tab).
 
-The Quick Access Toolbar is the row of four small buttons left of the **File** button. It holds **Save**, **Undo**, **Redo**, and **Print**.
+The quick toolbar is the row of four small buttons left of the **File** button. It holds **Save**, **Undo**, **Redo**, and **Print**.
 
 ## The Pages list
 

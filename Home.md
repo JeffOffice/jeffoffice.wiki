@@ -58,6 +58,7 @@ This is JeffPub's built-in Help, as web pages. In the program, press **F1** at a
 - [Screen readers, high contrast, and alt text](Screen-readers,-high-contrast,-and-alt-text)
 - [Check your design](Check-your-design)
 - [Change JeffPub's settings](Change-JeffPub's-settings)
+- [Choose a language](Choose-a-language)
 - [Get help and report problems](Get-help-and-report-problems)
 
 ## The ribbon's tabs

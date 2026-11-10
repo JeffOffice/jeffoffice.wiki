@@ -83,6 +83,7 @@ While you type in a table, **Tab** moves to the next cell. Tab in the last cell 
 | Master Page | Ctrl+M | View > Views |
 | Boundaries | Ctrl+Shift+O | View > Show |
 | Baselines | Ctrl+F7 | View > Show |
+| Full Screen | F11 | View > Show |
 | 100% | F9 | View > Zoom |
 | Whole Page | Ctrl+Shift+L | View > Zoom |
 | Help | F1 | Help > Help |

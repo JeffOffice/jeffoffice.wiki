@@ -68,6 +68,7 @@ While you type in a table, **Tab** moves to the next cell. Tab in the last cell 
 | Group | Ctrl+Shift+G | Home > Arrange |
 | Find | Ctrl+F | Home > Editing |
 | Replace | Ctrl+H | Home > Editing |
+| Go To… | Ctrl+G | Home > Editing |
 | Select All | Ctrl+A | Home > Editing > Select |
 | Insert Blank Page | Ctrl+Shift+N | Insert > Pages |
 | Insert Duplicate Page | Ctrl+Shift+U | Insert > Pages > Insert Blank Page |

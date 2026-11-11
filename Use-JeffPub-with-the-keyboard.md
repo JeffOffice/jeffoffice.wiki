@@ -96,6 +96,7 @@ Some keys cannot be given to a command, because the system or typing needs them.
 | Research | Alt+F7 | Review > Proofing |
 | Thesaurus | Shift+F7 | Review > Proofing |
 | Hyphenation… | Ctrl+Shift+H | Review > Check |
+| New Comment | Ctrl+Alt+M | Review > Comments |
 | Master Page | Ctrl+M | View > Views |
 | Boundaries | Ctrl+Shift+O | View > Show |
 | Baselines | Ctrl+F7 | View > Show |

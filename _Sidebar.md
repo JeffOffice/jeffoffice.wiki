@@ -27,6 +27,7 @@
 - [Add and adjust pictures](Add-and-adjust-pictures)
 - [Graphics Manager](Graphics-Manager)
 - [Draw shapes and lines](Draw-shapes-and-lines)
+- [Add charts](Charts)
 - [Icons, barcodes, and other objects](Icons,-barcodes,-and-other-objects)
 - [Move, align, group, and layer objects](Move,-align,-group,-and-layer-objects)
 - [Wrap text around objects](Wrap-text-around-objects)

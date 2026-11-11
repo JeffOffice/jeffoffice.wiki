@@ -17,6 +17,7 @@
 - [Bullets, numbering, and tabs](Bullets,-numbering,-and-tabs)
 - [Use styles](Use-styles)
 - [Add Text Art](Add-Text-Art)
+- [Add an equation](Add-an-equation)
 - [Make and edit tables](Make-and-edit-tables)
 - [Contents, footnotes, and endnotes](Contents,-footnotes,-and-endnotes)
 - [Spelling, thesaurus, research, and hyphenation](Spelling,-thesaurus,-research,-and-hyphenation)

@@ -72,6 +72,7 @@ While you type in a table, **Tab** moves to the next cell. Tab in the last cell 
 | Select All | Ctrl+A | Home > Editing > Select |
 | Insert Blank Page | Ctrl+Shift+N | Insert > Pages |
 | Insert Duplicate Page | Ctrl+Shift+U | Insert > Pages > Insert Blank Page |
+| Equation… | Alt+= | Insert > Text |
 | Link | Ctrl+K | Insert > Links |
 | Footnote | Ctrl+Alt+F | Insert > References |
 | Endnote | Ctrl+Alt+D | Insert > References |

@@ -21,6 +21,7 @@
 - [Make and edit tables](Make-and-edit-tables)
 - [Contents, footnotes, and endnotes](Contents,-footnotes,-and-endnotes)
 - [Spelling, thesaurus, research, and hyphenation](Spelling,-thesaurus,-research,-and-hyphenation)
+- [Translate text](Translate-text)
 - [Find and replace text](Find-and-replace-text)
 
 **Pictures and objects**

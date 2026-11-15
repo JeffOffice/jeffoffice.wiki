@@ -91,7 +91,6 @@ Some keys cannot be given to a command, because the system or typing needs them.
 | Link | Ctrl+K | Insert > Links |
 | Footnote | Ctrl+Alt+F | Insert > References |
 | Endnote | Ctrl+Alt+D | Insert > References |
-| Insert Page Number | Alt+Shift+P | Insert > Header & Footer |
 | Spelling | F7 | Review > Proofing |
 | Research | Alt+F7 | Review > Proofing |
 | Thesaurus | Shift+F7 | Review > Proofing |
@@ -106,10 +105,11 @@ Some keys cannot be given to a command, because the system or typing needs them.
 | Help | F1 | Help > Help |
 | Insert Date | Alt+Shift+D | Master Page > Header & Footer |
 | Insert Time | Alt+Shift+T | Master Page > Header & Footer |
+| Open | Ctrl+O | Quick Toolbar |
 | Save | Ctrl+S | Quick Toolbar |
+| Print | Ctrl+P | Quick Toolbar |
 | Undo | Ctrl+Z | Quick Toolbar |
 | Redo | Ctrl+Y | Quick Toolbar |
-| Print | Ctrl+P | Quick Toolbar |
 | Change Case | Shift+F3 |  |
 | Close | Ctrl+F4, Ctrl+W |  |
 | Collapse the Ribbon | Ctrl+F1 |  |
@@ -117,14 +117,15 @@ Some keys cannot be given to a command, because the system or typing needs them.
 | Duplicate | Ctrl+D |  |
 | Font… | Ctrl+Shift+F |  |
 | Go to Page… | F5 |  |
+| Insert Page Number | Alt+Shift+P |  |
 | New | Ctrl+N |  |
 | Next Page | Ctrl+PgDown |  |
-| Open | Ctrl+O |  |
+| Nonbreaking Hyphen | Ctrl+Shift+- |  |
+| Nonbreaking Space | Ctrl+Shift+Space |  |
 | Paste Formatting | Ctrl+Shift+V |  |
 | Previous Page | Ctrl+PgUp |  |
 | Save As | F12 |  |
 | Zoom In | Ctrl++ |  |
-| Zoom Out | Ctrl+- |  |
 
 ## Related
 

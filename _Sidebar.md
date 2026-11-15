@@ -60,6 +60,7 @@
 - [Check your design](Check-your-design)
 - [Comments](Comments)
 - [Change JeffPub's settings](Change-JeffPub's-settings)
+- [Security: what a file may reach out to](Security-what-a-file-may-reach-out-to)
 - [Choose a language](Choose-a-language)
 - [Get help and report problems](Get-help-and-report-problems)
 

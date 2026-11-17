@@ -20,6 +20,10 @@ To set many things at once, click the corner button of the **Font** group (or pr
 
 Click **Font Color** and pick a scheme, standard, or recent color. **More Colors…** opens the full picker, **Eyedropper** picks up a color from the page, and **Tints…** lists lighter and darker versions of a scheme color. **Automatic** brings back the style's color.
 
+## The mini toolbar
+
+When you select words with the mouse, a small bar floats above them. It has the buttons you use most: **Bold**, **Italic**, **Underline**, make the text smaller or bigger, left, center, and right alignment, bullets, and numbers. A **font box** sits above them, and a **font color** button is at their end. They are the same buttons as on the ribbon, and each one is a single step you can undo. The bar never takes the keyboard from your text. It goes away when you type, press Esc, scroll the page, or click so that no words are selected.
+
 ## Character spacing
 
 **Character Spacing** moves letters closer together or farther apart. Choose **Very Tight**, **Tight**, **Normal**, **Loose**, or **Very Loose**. **More Spacing…** opens the **Character Spacing** dialog. There you can also stretch letters, adjust kerning (the gap between two letters), and change word spacing.

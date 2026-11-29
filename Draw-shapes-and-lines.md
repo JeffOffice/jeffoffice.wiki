@@ -35,6 +35,17 @@ Select the shape and open the **Shape Format** tab.
 
 For every setting at once, click the small button at the corner of the **Shape Styles** group to open the **Format Shape** window.
 
+## Use the Format pane
+
+The **Format pane** is a panel on the right of the window that shows how the selected objects look and lets you change them. It has a page for **Fill & Line**, one for **Effects**, one for **Size & Properties**, and, when you selected only pictures, one for **Picture**.
+
+- To open it, right-click an object and choose **Format Pane**, or click the small button at the corner of **Shape Styles** or **Size** on the **Shape Format** tab. Click **Format Pane** again, or the **×** at its top right, to close it. JeffPub opens it the next time the same way you left it.
+- It follows what you select. Select several objects and a change goes to all of them. Where they differ, the box is blank.
+- Each change is one step, so **Ctrl+Z** takes back one change. A slider you drag is one step, counted when you let go.
+- Opening it, clicking through objects, and closing it change nothing in your publication.
+
+Some settings are only in **Format Object…** on the right-click menu: how text wraps around the object, the corner radius of a rounded shape, the sepia, washout, and tint recolors, the cell settings of a table, and the "Continued on page" notes of a text box.
+
 ## Add text to a shape
 
 Double-click the shape and type. You can also select it and press **Enter**, or right-click it and choose **Add Text**.

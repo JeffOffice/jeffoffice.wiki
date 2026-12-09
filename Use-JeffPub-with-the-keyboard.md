@@ -72,6 +72,7 @@ Some keys cannot be given to a command, because the system or typing needs them.
 | Small Caps | Ctrl+Shift+K | Home > Font > Change Case |
 | All Caps | Ctrl+Shift+A | Home > Font > Change Case |
 | Clear All Formatting | Ctrl+Space | Home > Font |
+| Select Numbers | Alt+Shift+N | Home > Paragraph > Numbering |
 | Special Characters | Ctrl+Shift+Y | Home > Paragraph |
 | Align Left | Ctrl+L | Home > Paragraph |
 | Center | Ctrl+E | Home > Paragraph |

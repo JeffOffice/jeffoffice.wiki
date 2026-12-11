@@ -1,6 +1,6 @@
 The **Text Box** tab appears, under the label **Text Box Tools**, when you select a text box or click in one. It goes away when you select something else.
 
-- **Text** has **Text Fit**, **Text Direction**, and **Hyphenation**. See [Add and format text boxes](Add-and-format-text-boxes).
+- **Text** has **Text Options…**, **Text Fit**, **Text Direction**, and **Hyphenation**. See [Add and format text boxes](Add-and-format-text-boxes).
 - **Alignment** places text left, center, right, justified, or distributed, and at the top, middle, or bottom of the box. It also has **Columns** and **Margins**. See [Add and format text boxes](Add-and-format-text-boxes).
 - **Linking** has **Create Link**, **Break**, **Previous**, and **Next** for flowing a story through several boxes. See [Flow text between text boxes](Flow-text-between-text-boxes).
 - **Font** repeats the font, size, and style tools from the **Home** tab. See [Format text](Format-text).
